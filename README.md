@@ -35,7 +35,7 @@ const heartHacker = {
 ### NEXUX_P
 <div align="center">
 
-[![NEXUX_P Repo Card](https://github-readme-stats.vercel.app/api/pin?username=heart-hacker-creator&repo=NEXUX_P&theme=nord&border_color=00ff66&title_color=00ff66&text_color=ffffff&icon_color=00ff66&bg_color=2e3440)](https://github.com/heart-hacker-creator/NEXUX_P)
+[![NEXUX_P Repo Card](https://github-stats-extended.vercel.app/api/pin?username=heart-hacker-creator&repo=NEXUX_P&theme=nord&border_color=00ff66&title_color=00ff66&text_color=ffffff&icon_color=00ff66&bg_color=2e3440)](https://github.com/heart-hacker-creator/NEXUX_P)
 
 </div>
 
@@ -54,7 +54,7 @@ const heartHacker = {
 ### ECC (Everything Claude Code)
 <div align="center">
 
-[![ECC Repo Card](https://github-readme-stats.vercel.app/api/pin?username=heart-hacker-creator&repo=ECC&theme=nord&border_color=00ff66&title_color=00ff66&text_color=ffffff&icon_color=00ff66&bg_color=2e3440)](https://github.com/heart-hacker-creator/ECC)
+[![ECC Repo Card](https://github-stats-extended.vercel.app/api/pin?username=heart-hacker-creator&repo=ECC&theme=nord&border_color=00ff66&title_color=00ff66&text_color=ffffff&icon_color=00ff66&bg_color=2e3440)](https://github.com/heart-hacker-creator/ECC)
 
 </div>
 
@@ -84,8 +84,8 @@ const heartHacker = {
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=heart-hacker-creator&show_icons=true&theme=nord&border_color=00ff66&title_color=00ff66&icon_color=00ff66&text_color=ffffff&bg_color=2e3440)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs?username=heart-hacker-creator&layout=compact&theme=nord&border_color=00ff66&title_color=00ff66&text_color=ffffff&bg_color=2e3440)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=heart-hacker-creator&show_icons=true&theme=nord&border_color=00ff66&title_color=00ff66&icon_color=00ff66&text_color=ffffff&bg_color=2e3440)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=heart-hacker-creator&layout=compact&theme=nord&border_color=00ff66&title_color=00ff66&text_color=ffffff&bg_color=2e3440)
 
 <br/><br/>
 
@@ -93,7 +93,7 @@ const heartHacker = {
 
 <br/><br/>
 
-[![GitHub Trophies](https://github-profile-trophy.herokuapp.com?username=heart-hacker-creator&theme=flat&no-bg=true&no-frame=true)](https://github.com/ryo-ma/github-profile-trophy)
+[![GitHub Trophies](https://gh-trophy.cdnsoft.net/?username=heart-hacker-creator&theme=flat&no-bg=true&no-frame=true)](https://github.com/ryo-ma/github-profile-trophy)
 
 <br/><br/>
 
