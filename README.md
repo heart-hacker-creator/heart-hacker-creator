@@ -35,7 +35,8 @@ const heartHacker = {
 ### NEXUX_P
 <div align="center">
 
-[![NEXUX_P Repo Card](https://github-stats-extended.vercel.app/api/pin?username=heart-hacker-creator&repo=NEXUX_P&theme=nord&border_color=00ff66&title_color=00ff66&text_color=ffffff&icon_color=00ff66&bg_color=2e3440)](https://github.com/heart-hacker-creator/NEXUX_P)
+[![Repository](https://img.shields.io/badge/Repository-NEXUX__P-00ff66?style=for-the-badge&logo=github&logoColor=black)](https://github.com/heart-hacker-creator/NEXUX_P)
+[![Language](https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/heart-hacker-creator/NEXUX_P)
 
 </div>
 
@@ -54,7 +55,8 @@ const heartHacker = {
 ### ECC (Everything Claude Code)
 <div align="center">
 
-[![ECC Repo Card](https://github-stats-extended.vercel.app/api/pin?username=heart-hacker-creator&repo=ECC&theme=nord&border_color=00ff66&title_color=00ff66&text_color=ffffff&icon_color=00ff66&bg_color=2e3440)](https://github.com/heart-hacker-creator/ECC)
+[![Repository](https://img.shields.io/badge/Repository-ECC-00ff66?style=for-the-badge&logo=github&logoColor=black)](https://github.com/heart-hacker-creator/ECC)
+[![Language](https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/heart-hacker-creator/ECC)
 
 </div>
 
