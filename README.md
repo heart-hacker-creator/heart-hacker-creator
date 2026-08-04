@@ -86,16 +86,16 @@ const heartHacker = {
 
 <div align="center">
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=heart-hacker-creator&show_icons=true&theme=nord&border_color=00ff66&title_color=00ff66&icon_color=00ff66&text_color=ffffff&bg_color=2e3440)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=heart-hacker-creator&show_icons=true&theme=nord&border_color=00ff66&title_color=00ff66&text_color=ffffff&bg_color=2e3440)
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=heart-hacker-creator&layout=compact&theme=nord&border_color=00ff66&title_color=00ff66&text_color=ffffff&bg_color=2e3440)
 
 <br/><br/>
 
-![Streak Stats](https://streak-stats.demolab.com?user=heart-hacker-creator&theme=nord&background=2e3440&border=00ff66&stroke=00ff66&ring=00ff66&fire=00ff66&currStreakLabel=00ff66)
+![Streak Stats](https://github-readme-streak-stats-eight.vercel.app/?user=heart-hacker-creator&theme=nord&background=2e3440&border=00ff66&stroke=00ff66&ring=00ff66&fire=00ff66&currStreakLabel=00ff66)
 
 <br/><br/>
 
-[![GitHub Trophies](https://gh-trophy.cdnsoft.net/?username=heart-hacker-creator&theme=flat&no-bg=true&no-frame=true)](https://github.com/ryo-ma/github-profile-trophy)
+[![GitHub Trophies](https://github-profile-trophy-orcin-eta.vercel.app/?username=heart-hacker-creator&theme=flat&no-bg=true&no-frame=true)](https://github.com/ryo-ma/github-profile-trophy)
 
 <br/><br/>
 
